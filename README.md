@@ -61,7 +61,7 @@ The **global payroll & HR software market** is estimated at **$30–35 billion**
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | License | Description | Best For |
+| GitHub_Stars | Project | License | Description | Best For |
 |-------|---------|---------|-------------|----------|
 | [![Frappe HR Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | **[Frappe HR](https://github.com/frappe/hrms)** | GPL-3.0 | Comprehensive HR/payroll with multi-currency, additional salary (bonuses, arrears), bulk processing, accounting-linked entries (ERPNext GL). Self-host free; cloud from $5/mo/site. | Orgs wanting full payroll + accounting integration |
 | [![Horilla Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) | **[Horilla](https://github.com/horilla/horilla-hr)** | LGPL-2.1 | Unified HRMS: payroll, recruitment, attendance, leave, performance. MIT-like flexibility to customize calculations & reports. Self-host or managed cloud. | Biz prioritizing everyday HR + payroll together |
@@ -79,7 +79,7 @@ The **global payroll & HR software market** is estimated at **$30–35 billion**
 | [![Hafta Stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social&color=white)](https://github.com/highoncarbs/Hafta/stargazers) | **[Hafta](https://github.com/highoncarbs/Hafta)** | MIT | JavaScript/Node payroll calculator: tax brackets, deductions, net pay. Lightweight, extensible. | JS devs needing payroll calc library |
 | [![Nepal Compliance Stars](https://img.shields.io/github/stars/yarsa/nepal-compliance?style=social&color=white)](https://github.com/yarsa/nepal-compliance/stargazers) | **[Nepal Compliance](https://github.com/yarsa/nepal-compliance)** | MIT | Nepal-specific statutory: PF, CIT, SSF, tax calculations, filing formats. | Nepali companies needing local compliance |
 
-> **Sorting**: By GitHub stars (descending). All star badges link to the repo's stargazers page.  
+> **Sorting**: By GitHub_Stars (descending). All Stars_Badges link to the repo's stargazers page.  
 > **Key Gap**: No open-source project **files returns or remits payments** to tax authorities across jurisdictions — that remains a commercial SaaS capability (Gusto, Rippling, ADP, OnPay).
 
 ### 🎯 Quick-Framework Guide
@@ -102,7 +102,7 @@ The **global payroll & HR software market** is estimated at **$30–35 billion**
 
 1. **Fork** the repo.
 2. Add/edit entries in `README.md` (follow existing table format).
-3. Include: name, link, 1–2 sentence description, pricing/free tier, company size (SaaS) or stars (OSS), license, and "Best for" tag.
+3. Include: name, link, 1–2 sentence description, pricing/free tier, company size (SaaS) or GitHub_Stars (OSS), license, and "Best for" tag.
 4. Submit PR with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
